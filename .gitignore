@@ -1,0 +1,6 @@
+node_modules
+*.db*
+android/release.*
+android/out
+.online-steps.json
+MY-WEBSITE.txt

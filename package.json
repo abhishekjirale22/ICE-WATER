@@ -1,0 +1,11 @@
+{
+  "name": "ice-water",
+  "version": "1.0.0",
+  "description": "ICE WATER: a 20-player 3D freeze tag game with an authoritative server",
+  "main": "server.js",
+  "scripts": { "start": "node --disable-warning=ExperimentalWarning server.js", "test": "node test/core.js && node --disable-warning=ExperimentalWarning test/server.js" },
+  "engines": { "node": ">=22.13" },
+  "dependencies": { "ws": "^8.18.0" },
+  "license": "UNLICENSED",
+  "private": true
+}
